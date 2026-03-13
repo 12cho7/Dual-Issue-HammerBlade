@@ -1,0 +1,23 @@
+# Backups and copies
+*.bak
+*_backup*
+*_server.sv
+*_base_mod.sv
+.DS_Store
+
+# Build / run artifacts
+*.riscv
+*.rvo
+*.o
+make.out
+utilization/
+
+# Docs (keep only README in repo)
+*.pdf
+*.docx
+~$*
+
+# Local / debug
+*.log
+*.csv
+*.resolved
