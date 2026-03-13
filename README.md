@@ -1,5 +1,7 @@
 # Dual-Issue HammerBlade (CSE 549 / EE 545 Final Project)
 
+![Dual-Issue Vanilla Core Architecture](Vanilla%20Core%20Large%20Dual%20Issue%20Arch.jpg)
+
 Final project for **CSE 549 / EE 545: Parallel Computer Architecture**. We modified the HammerBlade vanilla core so it can issue one integer and one floating-point instruction in the same cycle, and ran benchmarks to see where it actually helps.
 
 ---
